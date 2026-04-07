@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VintageVibe Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sticky Header Ala Shopee -->
+    <header class="shopee-header">
+        <div class="header-content">
+            <a href="#" class="logo-desktop">
+                <img src="logo.png" alt="VintageVibe Thrift Logo" class="brand-logo">
+                VintageVibe
+            </a>
+            <div class="search-container">
+                <div class="search-bar">
+                    <i class="fas fa-search search-icon"></i>
+                <input type="text" placeholder="Cari baju dress vintage...">
+                <i class="fas fa-camera camera-icon"></i>
+            </div>
+            <div class="header-actions">
+                <div class="cart-icon-wrapper" id="cart-icon-wrapper">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-badge" id="cart-badge">0</span>
+                </div>
+                <div class="chat-icon-wrapper">
+                    <i class="far fa-comments"></i>
+                </div>
+            </div>
+        </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Banner Slider (Dummy) -->
+        <div class="banner-section">
+            <div class="banner-content">
+                <h2>VintageVibe AI - Super Sale</h2>
+                <p>Diskon S/D 90% Untuk Baju Dress & Jaket!</p>
+            </div>
+        </div>
+
+        <!-- Quick Menu -->
+        <div class="quick-menu">
+            <div class="menu-item">
+                <div class="menu-icon bg-green"><i class="fas fa-truck"></i></div>
+                <span>Gratis Ongkir</span>
+            </div>
+            <div class="menu-item">
+                <div class="menu-icon bg-orange"><i class="fas fa-percent"></i></div>
+                <span>Cashback</span>
+            </div>
+            <div class="menu-item">
+                <div class="menu-icon bg-blue"><i class="fas fa-tshirt"></i></div>
+                <span>Fashion</span>
+            </div>
+            <div class="menu-item">
+                <div class="menu-icon bg-red"><i class="fas fa-bolt"></i></div>
+                <span>Flash Sale</span>
+            </div>
+        </div>
+
+        <!-- Section Rekomendasi/Daily Discover -->
+        <div class="section-title">
+            <h3 class="title-text">REKOMENDASI</h3>
+        </div>
+
+        <!-- Product Grid Ala Shopee -->
+        <div class="product-grid" id="product-grid">
+            
+            <!-- 1. Baju Dress -->
+            <div class="product-card" onclick="addToCart()">
+                <div class="product-image-container">
+                    <img src="dress.jpg" alt="Vintage 90s Dress" class="product-image">
+                    <span class="badge-discount">-50%</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Baju Dress Vintage 90s Original Authentic Preloved Full Motif Kekinian</div>
+                    <div class="product-tags">
+                        <span class="tag tag-promo">Grosir</span>
+                    </div>
+                    <div class="product-price-row">
+                        <span class="price">Rp187.000</span>
+                    </div>
+                    <div class="product-stats">
+                        <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                        <span class="sold">Terjual 1,2RB</span>
+                    </div>
+                    <div class="product-location">KOTA JAKARTA PUSAT</div>
+                </div>
+            </div>
+
+            <!-- 2. Jacket -->
+            <div class="product-card" onclick="addToCart()">
+                <div class="product-image-container">
+                    <img src="jacket.png" alt="Y2K Denim Jacket" class="product-image">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Y2K Denim Jacket Oversized Thrift Good Condition Tebal Hangat</div>
+                    <div class="product-tags"></div>
+                    <div class="product-price-row">
+                        <span class="price">Rp250.000</span>
+                    </div>
+                    <div class="product-stats">
+                        <span class="rating"><i class="fas fa-star"></i> 4.8</span>
+                        <span class="sold">Terjual 845</span>
+                    </div>
+                    <div class="product-location">KOTA BANDUNG</div>
+                </div>
+            </div>
+
+            <!-- 3. Sunglasses -->
+            <div class="product-card" onclick="addToCart()">
+                <div class="product-image-container">
+                    <img src="sunglasses.png" alt="Retro Sunglasses" class="product-image">
+                    <span class="badge-mall">Mall</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Kacamata Hitam Retro 70s Vintage UV Protection Sunglasses Pria Wanita</div>
+                    <div class="product-tags">
+                        <span class="tag tag-cod">COD</span>
+                    </div>
+                    <div class="product-price-row">
+                        <span class="price">Rp85.000</span>
+                    </div>
+                    <div class="product-stats">
+                        <span class="rating"><i class="fas fa-star"></i> 5.0</span>
+                        <span class="sold">Terjual 10RB+</span>
+                    </div>
+                    <div class="product-location">KOTA SURABAYA</div>
+                </div>
+            </div>
+
+            <!-- 4. Boots -->
+            <div class="product-card" onclick="addToCart()">
+                <div class="product-image-container">
+                    <img src="boots.png" alt="Leather Boots" class="product-image">
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Sepatu Boots Kulit Asli Classic Leather Retro Style Anti Slip Tahan Lama</div>
+                    <div class="product-tags"></div>
+                    <div class="product-price-row">
+                        <span class="price">Rp420.000</span>
+                    </div>
+                    <div class="product-stats">
+                        <span class="rating"><i class="fas fa-star"></i> 4.7</span>
+                        <span class="sold">Terjual 82</span>
+                    </div>
+                    <div class="product-location">KOTA MALANG</div>
+                </div>
+            </div>
+
+            <!-- 5. Tee -->
+            <div class="product-card" onclick="addToCart()">
+                <div class="product-image-container">
+                    <img src="tee.png" alt="80s Band Graphic Tee" class="product-image">
+                    <span class="badge-mall">Mall</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-title">Kaos Band 80s Graphic Tee Hitam Sablon Vintage Original Import</div>
+                    <div class="product-tags">
+                        <span class="tag tag-promo">Grosir</span>
+                    </div>
+                    <div class="product-price-row">
+                        <span class="price">Rp115.000</span>
+                    </div>
+                    <div class="product-stats">
+                        <span class="rating"><i class="fas fa-star"></i> 4.9</span>
+                        <span class="sold">Terjual 3,8RB</span>
+                    </div>
+                    <div class="product-location">KOTA YOGYAKARTA</div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Sticky Bottom Navigation Ala Shopee -->
+    <nav class="bottom-nav">
+        <div class="nav-item active">
+            <i class="fas fa-home"></i>
+            <span>Beranda</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-compass"></i>
+            <span>Mall</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-video"></i>
+            <span>Video</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-bell"></i>
+            <span>Notifikasi</span>
+        </div>
+        <div class="nav-item">
+            <i class="fas fa-user-circle"></i>
+            <span>Saya</span>
+        </div>
+    </nav>
+
+    <!-- Tost Notifikasi Add to Cart -->
+    <div id="toast" class="toast">Produk ditambahkan ke keranjang</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
